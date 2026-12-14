@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://rolinek.at">Website</a> ·
   <a href="https://www.linkedin.com/in/philipp-rolinek">LinkedIn</a> ·
-  <a href="mailto:philipp@rolinek.at">Email</a>
+  <a href="mailto:philipp@rolinek.at">Email</a><a href="https://notanai.co/philroli"></a>
 </p>
 
 ---
